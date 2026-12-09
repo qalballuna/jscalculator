@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Add & sub</title>
+
+    <style>
+        body {
+            background-color: peachpuff;
+            font-family: Arial, Helvetica, sans-serif;
+            text-align: center;
+        }
+
+        h1 {
+            color: blue;
+        }
+
+        input {
+            padding: 20px;
+            margin: 10px;
+        }
+
+        button {
+            background-color: pink;
+            color: white;
+            padding: 20px;
+            margin: 30px;
+            border-radius: 5px;
+        }
+
+        h3 {
+            color: navy;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>SUM</h1>
+
+    <h2>Calculation's</h2>
+
+    <input type="number" id="num1"
+    placeholder="first num">
+
+    <br><br>
+
+    <input type="number" id="num2"
+    placeholder="second num">
+
+    <br><br>
+
+    <button onclick="addNumbers()">Addition</button>
+
+    <button onclick="subNumbers()">Subtraction</button>
+
+    <button onclick="mulNumbers()">Multiplication</button>
+
+    <button onclick="divNumbers()">Division</button>
+
+    <h3 id="result">RESULT:</h3>
+
+    <script>
+
+        function addNumbers() {
+            let a = Number(document.getElementById("num1").value);
+            let b = Number(document.getElementById("num2").value);
+
+            let sum = a + b;
+
+            document.getElementById("result").innerHTML =
+            "Result = " + sum;
+        }
+
+        function subNumbers() {
+            let a = Number(document.getElementById("num1").value);
+            let b = Number(document.getElementById("num2").value);
+
+            let sub = a - b;
+
+            document.getElementById("result").innerHTML =
+            "Result = " + sub;
+        }
+
+        function mulNumbers() {
+            let a = Number(document.getElementById("num1").value);
+            let b = Number(document.getElementById("num2").value);
+
+            let mul = a * b;
+
+            document.getElementById("result").innerHTML =
+            "Result = " + mul;
+        }
+
+        function divNumbers() {
+            let a = Number(document.getElementById("num1").value);
+            let b = Number(document.getElementById("num2").value);
+
+            let div = a / b;
+
+            document.getElementById("result").innerHTML =
+            "Result = " + div;
+        }
+
+    </script>
+
+</body>
+</html>
